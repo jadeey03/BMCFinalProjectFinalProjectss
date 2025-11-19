@@ -1,0 +1,52 @@
+name: ecommerce_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^2.27.1
+  flutter_native_splash: ^2.4.7
+  firebase_auth: ^4.19.1
+  cloud_firestore: ^4.17.0
+  provider: ^6.1.5+1
+  intl: ^0.20.2
+  google_fonts: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  uses-material-design: true
+
+  # FIX: Ensure this assets section correctly includes the path to your logo.
+  # The path should be consistent with the flutter_native_splash configuration.
+  assets:
+    - assets/image/
+    # If your logo is specifically needed as an asset (e.g., in an Image widget),
+    # you can also list the specific file, but listing the directory is generally sufficient:
+    # - assets/image/logo.png
+
+flutter_native_splash:
+
+  color: "#FFFFFF"
+
+  image: assets/image/logo.png
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/image/logo.png
+
+  web: true
